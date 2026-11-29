@@ -1,5 +1,5 @@
 {
-  "reel_count": 11,
+  "reel_count": 12,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -18,9 +18,15 @@
       "angle_name": "Angle 3 \u2014 Coding & System Design Round Assistant",
       "hook": "When the interviewer asks for Big-O complexity live on call \u23f1\ufe0f\ud83d\udcbb",
       "timestamp": "2026-11-28 08:30:48"
+    },
+    {
+      "angle_idx": 4,
+      "angle_name": "Angle 4 \u2014 Stealth / Invisible Screen-Share Bar Feature",
+      "hook": "Notice why the top of my screen looks completely clean? \ud83e\udd2b\ud83d\udda5\ufe0f",
+      "timestamp": "2026-11-29 08:30:53"
     }
   ],
-  "last_promo_angle_idx": 3,
+  "last_promo_angle_idx": 4,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
