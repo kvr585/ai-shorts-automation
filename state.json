@@ -1,5 +1,5 @@
 {
-  "reel_count": 14,
+  "reel_count": 15,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -24,9 +24,15 @@
       "angle_name": "Angle 4 \u2014 Stealth / Invisible Screen-Share Bar Feature",
       "hook": "Notice why the top of my screen looks completely clean? \ud83e\udd2b\ud83d\udda5\ufe0f",
       "timestamp": "2026-11-29 08:30:53"
+    },
+    {
+      "angle_idx": 5,
+      "angle_name": "Angle 5 \u2014 Builder Story / Indie Project Reel",
+      "hook": "I built a Windows AI copilot because question banks failed me \ud83d\udee0\ufe0f\ud83d\udca1",
+      "timestamp": "2026-11-30 08:30:47"
     }
   ],
-  "last_promo_angle_idx": 4,
+  "last_promo_angle_idx": 5,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
