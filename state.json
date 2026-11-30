@@ -1,5 +1,5 @@
 {
-  "reel_count": 15,
+  "reel_count": 16,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -70,7 +70,23 @@
     "The 1954 Cession of the Island of San Juan de Ul\u00faa",
     "The 1989 Belgorod UFO Encounter",
     "The 1978 Valentia Island UFO Abduction",
-    "The 1977 Wow! Signal Counterpart - The 1991 'Oh My God!' Particle"
+    "The 1977 Wow! Signal Counterpart - The 1991 'Oh My God!' Particle",
+    "The 1977 Echidna Sound Deep Space Anomaly"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "PART 2: The Declassified Truth of the 1977 Signal #shorts #mystery",
+    "description": "PART 2 (FINALE): The declassified files reveal the terrifying origin of the 1977 signal. #shorts #viral #mystery",
+    "voiceover_script": "In Part 1, we explored the eerie 1977 deep space pulse, but when analysts decoded the telemetry, the truth shattered all logic. Declassified documents released decades later revealed that the signal wasn't coming from light-years away. It was originating from deep beneath the Earth's crust, bouncing off the upper atmosphere in a bizarre orbital reflection loop. Even more disturbing, subsequent geological surveys of the exact reflection epicenter uncovered a massive, perfectly spherical cavity bored deep inside solid mantle rock, predating human existence by millions of years. Inside this subterranean void, autonomous instruments were actively recording human radio broadcasts from the surface and instantly throwing them back into space, perfectly inverted. Something down there is listening, mimicking our signals, and waiting for a response we might not survive.",
+    "scene_keywords": [
+      "declassified document stamp",
+      "earth core cross section",
+      "subterranean spherical cavity",
+      "glowing seismic waves",
+      "ancient rock strata",
+      "radar screen reflection",
+      "underground abyss dark",
+      "creepy sci-fi cinematic finale"
+    ],
+    "topic": "The 1977 Echidna Sound Deep Space Anomaly"
+  }
 }
