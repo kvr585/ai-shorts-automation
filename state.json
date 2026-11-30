@@ -1,5 +1,5 @@
 {
-  "reel_count": 13,
+  "reel_count": 14,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -66,20 +66,5 @@
     "The 1978 Valentia Island UFO Abduction",
     "The 1977 Wow! Signal Counterpart - The 1991 'Oh My God!' Particle"
   ],
-  "pending_part_2": {
-    "title": "PART 2: What Hit Earth in 1991? #shorts #mystery",
-    "description": "PART 2 (FINALE): The terrifying origin and implications of the Oh-My-God particle. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the terrifying 1991 detection of a cosmic ray with the energy of a baseball. But when scientists calculated its trajectory backward, the nightmare deepened. The particle came from an empty patch of the sky containing zero known galaxies, quasars, or energetic sources capable of such acceleration. It defied the Greisen-Zatsepin-Kuzmin limit, a fundamental physics rule stating that high-energy particles should be shredded by cosmic microwave background radiation over long distances. This anomaly arrived completely unshielded, completely intact, and faster than theoretical limits allow. Even more chilling? Detectors have captured dozens more since. Whatever is shooting these ultra-high-energy projectiles at us is entirely unknown to modern science, and it is still out there watching.",
-    "scene_keywords": [
-      "trajectory calculation map",
-      "empty patch of deep space",
-      "cosmic microwave background",
-      "shredded particle graphic",
-      "modern particle detector array",
-      "futuristic science lab",
-      "glowing anomaly in space",
-      "fading dark silhouette"
-    ],
-    "topic": "The 1977 Wow! Signal Counterpart - The 1991 'Oh My God!' Particle"
-  }
+  "pending_part_2": null
 }
