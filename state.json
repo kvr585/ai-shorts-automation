@@ -1,5 +1,5 @@
 {
-  "reel_count": 22,
+  "reel_count": 23,
   "promo_history": [
     {
       "angle_idx": 2,
@@ -81,20 +81,5 @@
     "The 1908 50hertz Tasman Peninsula Phantom Bell",
     "The 1986 Tanganyika Animal Mass Suicidal Phenomenon"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Truth Behind Lake Tanganyika #shorts #mystery",
-    "description": "PART 2 (FINALE): Declassified oceanographic logs reveal the horrific secret behind the Lake Tanganyika mass drowning. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the eerie 1986 mass animal drownings at Lake Tanganyika, but when scientists pulled the top-secret bathymetric logs, everything changed. The lake didn't just vibrate; it had violently burped. Decades of trapped, lethal carbon dioxide from underwater volcanic vents had suddenly breached the surface, accompanied by a deafening, infrasonic frequency that bypassed normal human hearing. This freak limnic eruption silently targeted the inner ears of wildlife across a fifty-mile radius, inducing sudden, agonizing vertigo that drove land animals straight into the water for relief. The most terrifying part wasn't the gas cloud itself, but the modern seismic monitors that show those deep underwater chambers are actively refilling right now. Hit follow before this hidden anomaly hits the mainstream news.",
-    "scene_keywords": [
-      "underwater volcanic vent bubbling",
-      "massive gas bubble rising to surface",
-      "red sonar screen map tracking",
-      "scientific research ship on dark water",
-      "computer glitch transition effect",
-      "seismograph needle violently shaking",
-      "glowing warning alert symbol",
-      "dark cinematic lake panorama"
-    ],
-    "topic": "The 1986 Tanganyika Animal Mass Suicidal Phenomenon"
-  }
+  "pending_part_2": null
 }
