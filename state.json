@@ -1,12 +1,6 @@
 {
-  "reel_count": 29,
+  "reel_count": 30,
   "promo_history": [
-    {
-      "angle_idx": 4,
-      "angle_name": "Angle 4 \u2014 Stealth / Invisible Screen-Share Bar Feature",
-      "hook": "Notice why the top of my screen looks completely clean? \ud83e\udd2b\ud83d\udda5\ufe0f",
-      "timestamp": "2026-11-29 08:30:53"
-    },
     {
       "angle_idx": 5,
       "angle_name": "Angle 5 \u2014 Builder Story / Indie Project Reel",
@@ -36,9 +30,15 @@
       "angle_name": "Angle 1 \u2014 Freshers Interview Freeze Hook",
       "hook": "POV: Your brain goes completely blank in a live Google Meet round \ud83d\ude33\ud83e\udde0",
       "timestamp": "2026-12-04 08:31:11"
+    },
+    {
+      "angle_idx": 2,
+      "angle_name": "Angle 2 \u2014 Resume + JD Personalization Demo",
+      "hook": "Generic ChatGPT answers fail technical interviews \u274c\ud83d\udcc4",
+      "timestamp": "2026-12-05 08:30:50"
     }
   ],
-  "last_promo_angle_idx": 1,
+  "last_promo_angle_idx": 2,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
