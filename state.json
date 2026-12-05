@@ -1,5 +1,5 @@
 {
-  "reel_count": 30,
+  "reel_count": 31,
   "promo_history": [
     {
       "angle_idx": 5,
@@ -80,7 +80,23 @@
     "The 1977 Echidna Sound Deep Space Anomaly",
     "The 1908 50hertz Tasman Peninsula Phantom Bell",
     "The 1986 Tanganyika Animal Mass Suicidal Phenomenon",
-    "The 1967 Shag Harbor Equivalent - The Shivering Sands Forts Anomaly"
+    "The 1967 Shag Harbor Equivalent - The Shivering Sands Forts Anomaly",
+    "The 1989 Kerguelen Archipelago Acoustic Anomaly"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "PART 2: The Abyssal Signal #shorts #mystery",
+    "description": "PART 2 (FINALE): The shocking origin of the Kerguelen sub-bass pulse and what it means for our oceans. #shorts #viral #mystery",
+    "voiceover_script": "In Part 1, we explored the eerie sub-bass pulse rattling the Kerguelen Islands... but when deep-sea submersibles finally reached the abyss, the reality was far more disturbing. Analysts discovered that the rhythmic vibrations weren't coming from the crust at all\u2014they originated from a massive, shifting underwater volcanic vent system behaving unlike any geological formation on Earth. Deep within the fractured basalt of the seafloor, superheated magma chambers were acting like gigantic, natural organ pipes, rhythmically oscillating with trapped hydrothermal gases at a frequency that mimics artificial machinery. Even more baffling, acoustic analysis revealed the pulse was shifting its tempo, synchronizing with deep ocean thermal currents in a way that modern fluid dynamics still cannot replicate. Nature had accidentally built a bass speaker the size of a mountain. But the true question haunting scientists remains unanswered.",
+    "scene_keywords": [
+      "deep sea submersible",
+      "underwater volcanic vent",
+      "glowing magma chamber",
+      "hydrothermal plumes",
+      "ocean floor basalt",
+      "data analysis screen",
+      "deep ocean currents",
+      "mysterious deep sea abyss"
+    ],
+    "topic": "The 1989 Kerguelen Archipelago Acoustic Anomaly"
+  }
 }
