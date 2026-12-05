@@ -1,5 +1,5 @@
 {
-  "reel_count": 28,
+  "reel_count": 29,
   "promo_history": [
     {
       "angle_idx": 4,
@@ -82,20 +82,5 @@
     "The 1986 Tanganyika Animal Mass Suicidal Phenomenon",
     "The 1967 Shag Harbor Equivalent - The Shivering Sands Forts Anomaly"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Sealed Fort Transmission #shorts #mystery",
-    "description": "PART 2 (FINALE): The chilling truth behind the sealed Maunsell Sea Forts transmissions and what was found in the logs. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the eerie signals transmitting from the abandoned Maunsell Sea Forts... but when codebreakers analyzed the handwriting inside the sealed logbooks, the reality defied all logic. The ink was completely fresh, yet every entry was written in a cryptographic cipher that had been officially retired by naval intelligence twenty years prior. Even more disturbing, audio analysis of the continuous static pulses revealed a repeating numerical sequence that matched the exact launch coordinates of a top-secret, deep-sea research vessel that vanished without a trace in nineteen fifty-two. The forts were not just broadcasting random noise. They were acting as an automated receiver for an intelligence source originating from the pitch-black ocean floor directly beneath the towers. Government files detailing the incident remain heavily redacted to this very day.",
-    "scene_keywords": [
-      "decoding a cipher",
-      "naval intelligence office",
-      "creepy ocean floor",
-      "hidden military files",
-      "glowing numbers",
-      "rusted control panel",
-      "sunset over the sea",
-      "redacted document"
-    ],
-    "topic": "The 1967 Shag Harbor Equivalent - The Shivering Sands Forts Anomaly"
-  }
+  "pending_part_2": null
 }
