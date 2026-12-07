@@ -1,12 +1,6 @@
 {
-  "reel_count": 35,
+  "reel_count": 36,
   "promo_history": [
-    {
-      "angle_idx": 6,
-      "angle_name": "Angle 6 \u2014 Remote Job & Client Call Use Case",
-      "hook": "Working with international clients? Never lose track on Teams \ud83c\udf0d\ud83d\udcbc",
-      "timestamp": "2026-12-01 08:30:48"
-    },
     {
       "angle_idx": 7,
       "angle_name": "Angle 7 \u2014 Zero-Setup Friction Comparison",
@@ -36,9 +30,15 @@
       "angle_name": "Angle 3 \u2014 Coding & System Design Round Assistant",
       "hook": "When the interviewer asks for Big-O complexity live on call \u23f1\ufe0f\ud83d\udcbb",
       "timestamp": "2026-12-06 08:31:15"
+    },
+    {
+      "angle_idx": 4,
+      "angle_name": "Angle 4 \u2014 Stealth / Invisible Screen-Share Bar Feature",
+      "hook": "Notice why the top of my screen looks completely clean? \ud83e\udd2b\ud83d\udda5\ufe0f",
+      "timestamp": "2026-12-07 08:30:49"
     }
   ],
-  "last_promo_angle_idx": 3,
+  "last_promo_angle_idx": 4,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
