@@ -1,12 +1,6 @@
 {
-  "reel_count": 41,
+  "reel_count": 42,
   "promo_history": [
-    {
-      "angle_idx": 8,
-      "angle_name": "Angle 8 \u2014 Instant Free Trial Challenge",
-      "hook": "Test your next mock interview with AI coaching for 15 mins free \u23f1\ufe0f\ud83d\ude80",
-      "timestamp": "2026-12-03 08:30:46"
-    },
     {
       "angle_idx": 1,
       "angle_name": "Angle 1 \u2014 Freshers Interview Freeze Hook",
@@ -36,9 +30,15 @@
       "angle_name": "Angle 5 \u2014 Builder Story / Indie Project Reel",
       "hook": "I built a Windows AI copilot because question banks failed me \ud83d\udee0\ufe0f\ud83d\udca1",
       "timestamp": "2026-12-08 08:30:50"
+    },
+    {
+      "angle_idx": 6,
+      "angle_name": "Angle 6 \u2014 Remote Job & Client Call Use Case",
+      "hook": "Working with international clients? Never lose track on Teams \ud83c\udf0d\ud83d\udcbc",
+      "timestamp": "2026-12-09 08:30:49"
     }
   ],
-  "last_promo_angle_idx": 5,
+  "last_promo_angle_idx": 6,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
