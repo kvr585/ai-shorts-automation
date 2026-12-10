@@ -1,5 +1,5 @@
 {
-  "reel_count": 43,
+  "reel_count": 44,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -86,20 +86,5 @@
     "The 1990 Calvine UFO Incident",
     "The Shag Harbor UFO Incident of 1967"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Declassified Shag Harbor Cover-Up #shorts #mystery",
-    "description": "PART 2 (FINALE): Discover the shocking truth behind the underwater search and classified military reports. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the terrifying night a glowing craft plunged into Shag Harbor... but when military divers finally reached the seafloor, the reality was far more disturbing. Declassified Canadian military documents reveal that as rescue boats tracked the glowing object, it rapidly relocated underwater, unleashing a secondary mystery. Witnesses reported seeing a second, larger object hovering silently over the bay, seemingly communicating with the submerged craft before both vanished into deep oceanic trenches at impossible speeds. Days later, a massive joint task force of military personnel and American Navy units secretly scoured the seabed, finding absolutely nothing. Officially, the incident remains logged as an unexplained object. But newly surfaced files hint that whatever sank into that bay was tracked leaving Earth's atmosphere entirely.",
-    "scene_keywords": [
-      "military deep sea divers",
-      "declassified document stamps",
-      "radar screen tracking fast object",
-      "two glowing objects hovering in night sky",
-      "ocean trench silhouette",
-      "united states navy ships",
-      "empty ocean floor sunlight beams",
-      "rocket launching into dark space"
-    ],
-    "topic": "The Shag Harbor UFO Incident of 1967"
-  }
+  "pending_part_2": null
 }
