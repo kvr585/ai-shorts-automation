@@ -1,5 +1,5 @@
 {
-  "reel_count": 45,
+  "reel_count": 46,
   "promo_history": [
     {
       "angle_idx": 2,
@@ -84,7 +84,23 @@
     "The 1989 Kerguelen Archipelago Acoustic Anomaly",
     "The 1957 Antonio Villas Boas Abduction",
     "The 1990 Calvine UFO Incident",
-    "The Shag Harbor UFO Incident of 1967"
+    "The Shag Harbor UFO Incident of 1967",
+    "The 1969 Hessdalen Valley Light Phenomenon"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "PART 2: The Truth Behind The Hessdalen Lights #shorts #mystery",
+    "description": "PART 2 (FINALE): The shocking scientific breakdown of the Hessdalen Valley lights. #shorts #viral #mystery",
+    "voiceover_script": "In Part 1, we explored the glowing orbs haunting Norway, but when researchers analyzed the electromagnetic data, things got terrifying. Instruments recorded energy surges strong enough to power an entire city block, originating from completely empty air. Stranger still, spectrographic analysis revealed the lights were composed of pure, ionized plasma shaped into solid, geometric spheres. Some theorists suggest a natural battery effect from the valley's unique copper and zinc deposits interacting with underground seismic stress. But that terrifying hypothesis completely shatters when you learn that these lights actively react, flash back, and track human observers across the freezing terrain. Are they a bizarre, undiscovered geological lifeform, or a doorway to an entirely different dimension? Let me know your thoughts in the comments below.",
+    "scene_keywords": [
+      "glowing plasma sphere",
+      "scientific data graph",
+      "electric energy surge",
+      "underground mineral rocks",
+      "interactive light beam",
+      "researcher looking at monitor",
+      "snowy valley cinematic",
+      "unsolved anomaly mystery"
+    ],
+    "topic": "The 1969 Hessdalen Valley Light Phenomenon"
+  }
 }
