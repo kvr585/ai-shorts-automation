@@ -1,5 +1,5 @@
 {
-  "reel_count": 49,
+  "reel_count": 50,
   "promo_history": [
     {
       "angle_idx": 3,
@@ -88,20 +88,5 @@
     "The 1969 Hessdalen Valley Light Phenomenon",
     "The 1979 Vela Incident (The Double Flash)"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Radioactive Truth of Operation Phoenix #shorts #mystery",
-    "description": "PART 2 (FINALE): Declassified records and radioactive sheep reveal the truth behind the 1979 flash. #shorts #viral #mystery",
-    "voiceover_script": "They tried to tell us it was a camera glitch, but the thyroids of sheep thousands of miles away say otherwise. In Part 1, we explored the mystery \"double flash\" detected in 1979, but when declassified documents finally surfaced, the cover-up began to crumble. While the White House blamed a meteorite, researchers in Australia found Iodine-131\u2014a radioactive isotope only produced in nuclear blasts\u2014in local sheep shortly after the event. Even more chilling, US intelligence intercepted a secret South African naval task force moving through the exact coordinates of the flash. This was \"Operation Phoenix,\" a joint, illegal nuclear test between South Africa and Israel, conducted under a massive storm to hide the fallout. The \"glint\" was a lie to prevent a diplomatic nightmare. The flash was real, and the world was never supposed to know.",
-    "scene_keywords": [
-      "microscopic iodine-131 particles",
-      "sheep in Australian outback",
-      "South African naval ship silhouette",
-      "massive storm clouds",
-      "top secret declassified documents",
-      "radiation detector clicking",
-      "Israeli and South African flags",
-      "underwater submarine sonar"
-    ],
-    "topic": "The 1979 Vela Incident (The Double Flash)"
-  }
+  "pending_part_2": null
 }
