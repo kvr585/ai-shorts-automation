@@ -1,5 +1,5 @@
 {
-  "reel_count": 52,
+  "reel_count": 53,
   "promo_history": [
     {
       "angle_idx": 4,
@@ -89,20 +89,5 @@
     "The 1979 Vela Incident (The Double Flash)",
     "The 1965 Kecksburg UFO Incident"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Missing Kecksburg Artifact #shorts #mystery",
-    "description": "PART 2 (FINALE): Uncover the truth behind the missing military records and the classified debris of the Kecksburg UFO crash. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the fiery green fireball that crashed into Kecksburg in 1965, but when researchers filed a Freedom of Information Act lawsuit decades later, the truth turned far darker. NASA officially admitted they inspected debris from the site, but shockingly claimed all records and the physical artifact itself completely vanished from government archives in the nineteen seventies. Investigative journalists tracked down classified military logs revealing that flatbeds transported the acorn object directly to Wright-Patterson Air Force Base, the epicenter of top-secret aerospace research. Even more chillingly, locals who touched the fallen object reported severe radiation burns and strange electromagnetic anomalies that lingered in their homes for weeks. To this day, the United States government maintains that no extraterrestrial technology was ever recovered, leaving us to wonder where the ultimate piece of physical evidence was hidden.",
-    "scene_keywords": [
-      "declassified document stamps top secret",
-      "wright patterson air force base",
-      "empty government archive room",
-      "radiation warning symbol glowing",
-      "mysterious metallic fragment macro",
-      "investigative reporter looking at files",
-      "futuristic mystery deep dive",
-      "dark cinematic forest closing shot"
-    ],
-    "topic": "The 1965 Kecksburg UFO Incident"
-  }
+  "pending_part_2": null
 }
