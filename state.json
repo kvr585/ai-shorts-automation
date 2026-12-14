@@ -1,5 +1,5 @@
 {
-  "reel_count": 55,
+  "reel_count": 56,
   "promo_history": [
     {
       "angle_idx": 5,
@@ -90,20 +90,5 @@
     "The 1965 Kecksburg UFO Incident",
     "The 1989 Dyatlov-Like Hinterkaifeck Murders Solitude"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Killer Who Lived in the Attic #shorts #mystery",
-    "description": "PART 2 (FINALE): Uncovering the terrifying truth of the Hinterkaifeck murders. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the brutal slaughter at the Hinterkaifeck farmstead, but when investigators searched the property, the deepest nightmare emerged. Smoke continued rising from the chimney days after the murders, meaning someone had been tending the fires, eating the family's food, and tending to the cattle long after the victims were dead. The killer had been living undetected in the cramped, freezing attic right above the living quarters for days. Over one hundred suspects were interrogated, and countless psychic visions were tested, yet no one was ever charged. To this day, the farm has been entirely demolished, leaving behind a chilling historical void. Who stayed behind in that attic? We may never truly know.",
-    "scene_keywords": [
-      "smoke coming from chimney winter",
-      "dark dusty attic wood beams",
-      "old vintage police files",
-      "magnifying glass on old map",
-      "creepy empty farmhouse hallway",
-      "dramatic sunset over german fields",
-      "ghostly shadow cast on wall",
-      "unsolved mystery cinematic finale"
-    ],
-    "topic": "The 1989 Dyatlov-Like Hinterkaifeck Murders Solitude"
-  }
+  "pending_part_2": null
 }
