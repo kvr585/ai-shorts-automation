@@ -1,12 +1,6 @@
 {
-  "reel_count": 62,
+  "reel_count": 63,
   "promo_history": [
-    {
-      "angle_idx": 7,
-      "angle_name": "Angle 7 \u2014 Zero-Setup Friction Comparison",
-      "hook": "Stop dealing with clunky, laggy browser extensions \u26a1\ud83d\udcbb",
-      "timestamp": "2026-12-10 08:30:53"
-    },
     {
       "angle_idx": 8,
       "angle_name": "Angle 8 \u2014 Instant Free Trial Challenge",
@@ -36,9 +30,15 @@
       "angle_name": "Angle 4 \u2014 Stealth / Invisible Screen-Share Bar Feature",
       "hook": "Notice why the top of my screen looks completely clean? \ud83e\udd2b\ud83d\udda5\ufe0f",
       "timestamp": "2026-12-15 08:30:55"
+    },
+    {
+      "angle_idx": 5,
+      "angle_name": "Angle 5 \u2014 Builder Story / Indie Project Reel",
+      "hook": "I built a Windows AI copilot because question banks failed me \ud83d\udee0\ufe0f\ud83d\udca1",
+      "timestamp": "2026-12-16 08:30:44"
     }
   ],
-  "last_promo_angle_idx": 4,
+  "last_promo_angle_idx": 5,
   "past_topics": [
     "The Subterranean Vault Anomaly",
     "The Shag Harbour UFO Incident",
