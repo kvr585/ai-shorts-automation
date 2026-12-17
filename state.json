@@ -1,5 +1,5 @@
 {
-  "reel_count": 64,
+  "reel_count": 65,
   "promo_history": [
     {
       "angle_idx": 8,
@@ -93,20 +93,5 @@
     "The 1997 Phoenix Lights Mass Sighting",
     "The 1968 USS Scorpion Disappearance"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Secret Acoustic Declassification #shorts #mystery",
-    "description": "PART 2 (FINALE): The terrifying audio proof behind the USS Scorpion's final moments. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the vanishing of the USS Scorpion... but when naval analysts finally deciphered the classified acoustic tapes, the reality was far worse than anyone imagined. The hydrophones captured not one, but multiple violent implosion signatures separated by agonizing minutes. Stranger still, investigators found evidence of an internal explosion, leading to terrifying theories ranging from a defective MK-37 torpedo self-detonating to an unacknowledged superpower engagement on the ocean floor during the height of the Cold War. When the wreckage was finally located thousands of feet down, the hull had been violently compressed into an unrecognizable mangled mass of twisted steel. To this day, the US Navy vehemently denies any hostile action, yet the exact sequence of events inside that control room remains one of the darkest classified secrets of the twentieth century.",
-    "scene_keywords": [
-      "declassified top secret stamp",
-      "mangled submarine wreckage",
-      "deep sea robotic arm",
-      "cold war bunker interior",
-      "encrypted audio frequency",
-      "dark ocean trench floor",
-      "mysterious naval archive",
-      "chilling underwater shadows"
-    ],
-    "topic": "The 1968 USS Scorpion Disappearance"
-  }
+  "pending_part_2": null
 }
