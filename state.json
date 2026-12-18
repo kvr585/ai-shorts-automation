@@ -1,5 +1,5 @@
 {
-  "reel_count": 67,
+  "reel_count": 68,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -94,20 +94,5 @@
     "The 1968 USS Scorpion Disappearance",
     "The 1966 Lead Masks Case"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Vint\u00e9m Hill Cosmic Secret #shorts #mystery",
-    "description": "PART 2 (FINALE): The shocking truth behind the lead masks and the orange orb encounter. #shorts #viral #mystery",
-    "voiceover_script": "The autopsy of the lead mask victims didn't find poison; it found a total absence of something that should have been there. In Part 1, we explored the discovery of two men dead on a hill wearing radiation masks, but when investigators dug deeper, the case turned cosmic. Despite the cryptic note about ingesting capsules, toxicology reports mysteriously vanished, and the official cause of death was never determined. However, witnesses in the nearby town of Niter\u00f3i reported a glowing, orange orb hovering directly over Vint\u00e9m Hill at the exact moment the technicians died. It was later discovered the men belonged to a secret sect of spiritualists convinced they could communicate with extraterrestrials using psychedelics. They wore the lead masks to protect their eyes from a blinding light they expected to descend from the stars. They weren't murdered; they were ready.",
-    "scene_keywords": [
-      "glowing orange ufo",
-      "autopsy room cinematic",
-      "scientific spiritualist symbols",
-      "blinding white light",
-      "night sky time lapse",
-      "declassified document folders",
-      "atmospheric mountain peak",
-      "strange pill capsules"
-    ],
-    "topic": "The 1966 Lead Masks Case"
-  }
+  "pending_part_2": null
 }
