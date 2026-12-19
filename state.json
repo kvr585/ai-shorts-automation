@@ -1,5 +1,5 @@
 {
-  "reel_count": 72,
+  "reel_count": 73,
   "promo_history": [
     {
       "angle_idx": 3,
@@ -92,7 +92,23 @@
     "The 1994 Zimbabwe UFO Encounter",
     "The 1997 Phoenix Lights Mass Sighting",
     "The 1968 USS Scorpion Disappearance",
-    "The 1966 Lead Masks Case"
+    "The 1966 Lead Masks Case",
+    "The 1912 Elkmont Sound Anomaly"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "PART 2: The Underground Truth Revealed #shorts #mystery",
+    "description": "PART 2 (FINALE): The chilling resolution of the 1912 Elkmont seismic mystery. #shorts #viral #mystery",
+    "voiceover_script": "In Part 1, we explored the terrifying rhythmic heartbeat echoing beneath Elkmont, but when the logging company finally drilled a test shaft down twelve hundred feet into the bedrock, the drill bit hit something hollow. Instead of stone, pressurized gas erupted, carrying a sound so loud it ruptured the eardrums of every worker on site. Declassified company archives later revealed it was not natural gas at all. The acoustic frequency matched a massive, man-made cavity buried centuries before modern settlement. Inside that sealed subterranean chamber, the recording equipment picked up a faint, repeating voice speaking in an unknown dialect, counting down backward. The shaft was immediately sealed with tons of concrete by federal agents, but to this day, the residents who left refuse to talk about what crawled out.",
+    "scene_keywords": [
+      "industrial deep drilling rig sparks and smoke",
+      "massive underground cavern glowing with blue light",
+      "cracked concrete seal with warning symbols",
+      "old vintage audio tape reel spinning rapidly",
+      "declassified government document with heavy redactions",
+      "dark mysterious forest with strange glowing fog",
+      "frightened old miner looking directly at camera",
+      "cinematic dark dramatic logo reveal mystery"
+    ],
+    "topic": "The 1912 Elkmont Sound Anomaly"
+  }
 }
