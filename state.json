@@ -1,5 +1,5 @@
 {
-  "reel_count": 76,
+  "reel_count": 77,
   "promo_history": [
     {
       "angle_idx": 4,
@@ -96,20 +96,5 @@
     "The 1912 Elkmont Sound Anomaly",
     "The 1955 SS Cotopaxi Phantom Return"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Shocking Logbook Secret #shorts #mystery",
-    "description": "PART 2 (FINALE): We reveal the chilling truth behind the sudden reappearance of the SS Cotopaxi. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the eerie reappearance of the long-lost SS Cotopaxi in nineteen fifty-five... but when investigators opened the cabin, the truth was terrifying. The captain's navigation logbook was recovered, filled with frantic daily entries detailing strange atmospheric anomalies and a bizarre green fog that surrounded the vessel right before its disappearance in nineteen twenty-five. Yet, the handwriting abruptly stopped mid-sentence on December first, matching the exact day it radioed a distress signal thirty years prior. Modern maritime archives confirmed the ship's serial numbers and boiler specifications were an exact, undeniable match. Coast guard files were quickly classified, leaving historians baffled. How did a vessel lost for three decades drift back into port with fresh wake? The ocean still guards its darkest secrets.",
-    "scene_keywords": [
-      "vintage captain writing",
-      "mysterious green fog",
-      "old navigation charts",
-      "classified stamp document",
-      "abandoned cabin interior",
-      "ocean waves crashing",
-      "mysterious maritime wreckage",
-      "cinematic dark ocean"
-    ],
-    "topic": "The 1955 SS Cotopaxi Phantom Return"
-  }
+  "pending_part_2": null
 }
