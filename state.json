@@ -1,5 +1,5 @@
 {
-  "reel_count": 82,
+  "reel_count": 83,
   "promo_history": [
     {
       "angle_idx": 6,
@@ -97,20 +97,5 @@
     "The 1955 SS Cotopaxi Phantom Return",
     "The 1953 Kinross Incident"
   ],
-  "pending_part_2": {
-    "title": "The Cover-Up at Lake Superior #shorts #mystery",
-    "description": "PART 2 (FINALE): The shocking truth behind the Kinross disappearance and the 2,000 MPH escape. #shorts #viral #mystery",
-    "voiceover_script": "The government says it was a Canadian cargo plane, but Canada says they weren't even flying that night. In Part 1, we explored the Kinross jet disappearance, but when investigators dug into the declassified files, the math didn't add up. The Air Force claimed Moncla intercepted a Royal Canadian Air Force C-47. However, the Canadian government officially denied having any aircraft in the restricted zone. Decades later, a mysterious Great Lakes Dive Company claimed to find the F-89 wreckage in 2006, resting next to a metallic, teardrop-shaped object. But before anyone could verify the site, the company vanished, their website was scrubbed, and the sonar images were labeled as fakes by unknown sources. Most chillingly, the radar logs show the UFO didn't just merge with the jet; it accelerated to nearly 2,000 miles per hour.",
-    "scene_keywords": [
-      "declassified military documents",
-      "underwater sonar scan",
-      "teardrop shaped metallic object",
-      "dark deep water wreckage",
-      "canadian air force logo",
-      "fast moving light streak",
-      "classified stamp paper",
-      "mysterious vanishing website"
-    ],
-    "topic": "The 1953 Kinross Incident"
-  }
+  "pending_part_2": null
 }
