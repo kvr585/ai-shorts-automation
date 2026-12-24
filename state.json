@@ -1,5 +1,5 @@
 {
-  "reel_count": 85,
+  "reel_count": 86,
   "promo_history": [
     {
       "angle_idx": 7,
@@ -98,20 +98,5 @@
     "The 1953 Kinross Incident",
     "The 1978 Benziston Mine Atmosphere Anomaly"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Truth Beneath the Earth #shorts #mystery",
-    "description": "PART 2 (FINALE): The declassified files reveal what was truly breathing down there. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the terrifying day twelve miners collapsed in a South African shaft... but when independent physicists analyzed the sealed air samples, the reality was far worse. The air inside the Benziston pocket wasn't just depleted\u2014it was completely stripped of free electrons, creating a localized void of quantum stability. Declassified corporate memos reveal that prior to the incident, drilling operations had breached an ancient, completely sealed subterranean cavity untouched for billions of years. Inside, the trapped atmospheric pressure registered zero while maintaining solid matter density. Even more disturbing, audio logs recovered from the fallen miners helmets captured a rhythmic, metallic clicking sound echoing directly from within the solid rock walls just seconds before they passed out. It was a frequency that modern science still cannot replicate, proving something ancient is waiting below.",
-    "scene_keywords": [
-      "classified document stamps",
-      "quantum physics data graph",
-      "ancient cave rock texture",
-      "waveform audio analysis screen",
-      "creepy subterranean chamber",
-      "glowing seismic equipment",
-      "dark mysterious cavern",
-      "cinematic thriller ending"
-    ],
-    "topic": "The 1978 Benziston Mine Atmosphere Anomaly"
-  }
+  "pending_part_2": null
 }
