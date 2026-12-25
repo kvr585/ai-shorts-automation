@@ -1,5 +1,5 @@
 {
-  "reel_count": 88,
+  "reel_count": 89,
   "promo_history": [
     {
       "angle_idx": 8,
@@ -99,20 +99,5 @@
     "The 1978 Benziston Mine Atmosphere Anomaly",
     "The 1967 Solway Firth Spaceman Anomaly"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Truth Behind The Solway Spaceman #shorts #mystery",
-    "description": "PART 2 (FINALE): Declassified files and bizarre witness testimonies reveal the terrifying truth behind the Solway Firth anomaly. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the eerie Solway Firth photograph featuring an unexplained astronaut figure, but when authorities dug deeper, the mystery only escalated. Templeton received urgent visits from secret government agents driving unmarked black cars, who demanded he take them to the exact spot of the sighting. Stranger still, pilots from a nearby Royal Air Force base stepped forward, claiming their automated test flights mysteriously aborted that exact afternoon due to the sudden appearance of two humanoid figures matching the exact description in the marsh. Experts tested every possible photographic trick of the era, yet modern forensic analysts confirm the anomaly remains completely inexplicable. Was this an interdimensional visitor, or did a family camera capture something far darker?",
-    "scene_keywords": [
-      "secret government agents",
-      "unmarked black cars",
-      "raf fighter jets",
-      "control room radar",
-      "forensic photo analysis",
-      "glowing entity",
-      "marshland at dusk",
-      "cinematic cinematic lens flare"
-    ],
-    "topic": "The 1967 Solway Firth Spaceman Anomaly"
-  }
+  "pending_part_2": null
 }
