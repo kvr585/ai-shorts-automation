@@ -1,5 +1,5 @@
 {
-  "reel_count": 91,
+  "reel_count": 92,
   "promo_history": [
     {
       "angle_idx": 1,
@@ -100,20 +100,5 @@
     "The 1967 Solway Firth Spaceman Anomaly",
     "The 1962 Project Orion Nuclear Spaceship"
   ],
-  "pending_part_2": {
-    "title": "PART 2: Why Project Orion Was Erased #shorts #mystery",
-    "description": "PART 2 (FINALE): The chilling reason the US government suddenly banned the nuclear spaceship program forever. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the insane Cold War plan to power a colossal starship using thousands of nuclear explosions, but when researchers ran the atmospheric fallout math, the terrifying truth emerged. To lift Project Orion off the ground, hundreds of radioactive detonations would blanket the Earth in catastrophic levels of lethal strontium-90, effectively poisoning millions of innocent citizens just to leave the atmosphere. Even worse, calculations proved that launching a single Orion fleet would trigger worldwide genetic mutations from residual fallout alone. Fearing global ecological suicide and facing the newly signed Nuclear Test Ban Treaty of nineteen sixty-three, the United States government instantly classified the entire initiative, locking away the blueprints forever and leaving humanity's greatest engine for the stars buried in dark government vaults.",
-    "scene_keywords": [
-      "earth from space fallout",
-      "radioactive fallout map",
-      "strontium ninety chemical symbol",
-      "dna strand mutation graphic",
-      "nuclear test ban treaty signing",
-      "top secret stamp document",
-      "vault door closing dark",
-      "starfield deep cosmos"
-    ],
-    "topic": "The 1962 Project Orion Nuclear Spaceship"
-  }
+  "pending_part_2": null
 }
