@@ -1,5 +1,5 @@
 {
-  "reel_count": 93,
+  "reel_count": 94,
   "promo_history": [
     {
       "angle_idx": 2,
@@ -98,7 +98,23 @@
     "The 1953 Kinross Incident",
     "The 1978 Benziston Mine Atmosphere Anomaly",
     "The 1967 Solway Firth Spaceman Anomaly",
-    "The 1962 Project Orion Nuclear Spaceship"
+    "The 1962 Project Orion Nuclear Spaceship",
+    "The 1950 Over Lake Erie Disappearance of Flight 2501"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "PART 2: The Dark Truth of Flight 2501 #shorts #mystery",
+    "description": "PART 2 (FINALE): Uncovering the classified secrets and bizarre anomalies behind Flight 2501. #shorts #viral #mystery",
+    "voiceover_script": "In Part 1, we explored the sudden disappearance of Flight 2501 over Lake Erie, but when independent divers finally located the debris field decades later, they uncovered a baffling anomaly. The wreckage wasn't just scattered; it was violently pulverized into thousands of microscopic fragments, defying standard aviation crash physics. Stranger still, confidential military logs from that exact night revealed heavily encrypted radar tracks showing an unidentified, fast moving object intersecting the commercial airliner's flight path just seconds before the cabin depressurized. Official government files were mysteriously scrubbed, and the exact coordinates of the primary debris site were quietly classified for generations. Was Flight 2501 taken down by a catastrophic mid-air structural failure, or did it collide with an unknown anomaly lurking in the stormy skies?",
+    "scene_keywords": [
+      "vintage aviation wreckage underwater",
+      "classified government documents",
+      "encrypted military radar display",
+      "secret archives room",
+      "scuba diver exploring deep water",
+      "shattered metal airplane parts",
+      "mysterious light in night sky",
+      "dark cinematic lake surface"
+    ],
+    "topic": "The 1950 Over Lake Erie Disappearance of Flight 2501"
+  }
 }
