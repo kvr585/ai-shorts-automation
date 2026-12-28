@@ -1,5 +1,5 @@
 {
-  "reel_count": 99,
+  "reel_count": 100,
   "promo_history": [
     {
       "angle_idx": 4,
@@ -100,7 +100,23 @@
     "The 1967 Solway Firth Spaceman Anomaly",
     "The 1962 Project Orion Nuclear Spaceship",
     "The 1950 Over Lake Erie Disappearance of Flight 2501",
-    "The 1991 Patomsk Crater Anomaly"
+    "The 1991 Patomsk Crater Anomaly",
+    "The 1996 Varginha Incident"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "THE DEADLY TRUTH OF VARGINHA #shorts #mystery",
+    "description": "PART 2 (FINALE): The declassified medical reports and the deadly price of contact. #shorts #viral #mystery #space",
+    "voiceover_script": "The declassified autopsy reports reveal a biological anomaly that defies every known law of human DNA. In Part 1, we explored the Varginha creature\u2019s capture, but when we dig into the fate of Officer Marco Chereze, the mystery turns deadly. Chereze, who touched the creature with his bare hands, developed a massive infection that baffled every doctor. His blood turned a dark, viscous black, and his immune system simply stopped functioning as if it didn't recognize his own cells. Years later, leaked documents from the ESA and American intelligence suggested a craft was tracked entering the atmosphere that morning, crashing exactly where the military converged. While the official story blamed a deformed couple and heavy rain, the secret transport of lead-lined caskets to a high-security facility tells a terrifyingly different story.",
+    "scene_keywords": [
+      "microscopic black blood",
+      "declassified document stamp",
+      "metallic craft debris",
+      "hospital monitor flatlining",
+      "lead-lined casket transport",
+      "green radar tracking",
+      "high-security gate fence",
+      "shadowy government meeting"
+    ],
+    "topic": "The 1996 Varginha Incident"
+  }
 }
