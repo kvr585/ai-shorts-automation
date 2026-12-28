@@ -1,5 +1,5 @@
 {
-  "reel_count": 97,
+  "reel_count": 98,
   "promo_history": [
     {
       "angle_idx": 3,
@@ -102,20 +102,5 @@
     "The 1950 Over Lake Erie Disappearance of Flight 2501",
     "The 1991 Patomsk Crater Anomaly"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Truth Inside the Patomsk Crater #shorts #mystery",
-    "description": "PART 2 (FINALE): Uncovering the shocking secrets hidden deep beneath the Siberian anomaly. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the eerie Siberian stone cone that terrifies locals... but when researchers analyzed deep subterranean core samples, the impossible was confirmed. Advanced acoustic sounding revealed a dense, highly metallic object buried nearly five hundred feet directly beneath the crater center, perfectly suspended in the bedrock. It is not a meteorite, because there is no impact crater rim or thermal melting of the surrounding rock. Instead, magnetic anomaly scans show it possesses an artificial, highly symmetrical geometry completely alien to natural geological formations. Some top physicists whispered of a dense chunk of exotic matter or a crashed subterranean probe from deep space, while official military files were quietly sealed under maximum security. Whatever lies trapped beneath that frozen Russian soil is still active, and it is broadcasting something into the dark.",
-    "scene_keywords": [
-      "underground metallic anomaly",
-      "subterranean acoustic scan",
-      "sealed military file dossier",
-      "glowing alien object core",
-      "siberian research outpost",
-      "radar screen frequency wave",
-      "frozen crater winter night",
-      "ominous dark sci-fi finale"
-    ],
-    "topic": "The 1991 Patomsk Crater Anomaly"
-  }
+  "pending_part_2": null
 }
