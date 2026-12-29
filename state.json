@@ -1,5 +1,5 @@
 {
-  "reel_count": 102,
+  "reel_count": 103,
   "promo_history": [
     {
       "angle_idx": 5,
@@ -101,7 +101,23 @@
     "The 1962 Project Orion Nuclear Spaceship",
     "The 1950 Over Lake Erie Disappearance of Flight 2501",
     "The 1991 Patomsk Crater Anomaly",
-    "The 1996 Varginha Incident"
+    "The 1996 Varginha Incident",
+    "The 1986 Brazilian Night of the UFOs"
   ],
-  "pending_part_2": null
+  "pending_part_2": {
+    "title": "The Day the Military Admitted the Truth #shorts #mystery",
+    "description": "PART 2 (FINALE): The shocking conclusion to the 1986 Sao Paulo incident and the official military admission. #shorts #viral #mystery",
+    "voiceover_script": "The Brazilian government didn't hide the truth; they held a live press conference and admitted they were helpless. In Part 1, we explored the 1986 jet chase over Brazil, but when the official reports were finally declassified, the reality was even stranger. Air Force Brigadier General Otavio Moreira Lima publicly confirmed that the objects were solid, metallic, and intelligently controlled. Radar data proved these crafts were nearly three hundred feet wide, yet they produced no sonic booms while breaking the sound barrier. Most chillingly, the documents reveal that the objects began mimicking the maneuvers of the fighter jets, effectively scanning our military capabilities in real-time. To this day, no country has claimed responsibility, and no technology on Earth can replicate that speed. We weren't just being observed; we were being tested by something far beyond our comprehension.",
+    "scene_keywords": [
+      "military press conference 1980s",
+      "declassified top secret stamp",
+      "technical radar blueprints",
+      "giant metallic sphere",
+      "physics defying flight path",
+      "shadowy intelligence officer",
+      "starry night sky anomaly",
+      "cinematic deep space nebula"
+    ],
+    "topic": "The 1986 Brazilian Night of the UFOs"
+  }
 }
