@@ -1,5 +1,5 @@
 {
-  "reel_count": 106,
+  "reel_count": 107,
   "promo_history": [
     {
       "angle_idx": 6,
@@ -105,20 +105,5 @@
     "The 1986 Brazilian Night of the UFOs",
     "The 1973 Coyne Helicopter UFO Encounter"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Pentagon Coverup Exposed #shorts #mystery",
-    "description": "PART 2 (FINALE): Radar confirmation and magnetic compass destruction after anti-gravity encounter. #shorts #viral #mystery",
-    "voiceover_script": "Government radar confirmed a stationary object hovering directly above an Army helicopter before it vanished. In Part 1, we explored an Army helicopter pulled upward against its controls... but when declassified military records surfaced, the truth became far stranger. Ground witnesses across three separate Ohio counties independently reported seeing the glowing green light engulfing the military craft, matching the crew's exact timeline. Radar operators at Cleveland Air Center confirmed a mysterious radar target instantly stopping beside the Huey. Even more disturbing, post-flight military inspections revealed all onboard magnetic compasses were permanently inverted and destroyed. The Pentagon launched a classified investigation, ultimately claiming the decorated crew had misidentified a falling meteor. Yet all four aviators passed rigorous polygraph tests, maintaining until death that an anti-gravity craft forcibly seized their helicopter.",
-    "scene_keywords": [
-      "green radar scope target screen glowing green dots",
-      "vintage 1970s air traffic control tower room night",
-      "eyewitness looking up illuminated night sky rural ohio",
-      "military hangar inspection helicopter dashboard gauge",
-      "broken spinning magnetic compass military dashboard",
-      "top secret declassified government paper document stamped",
-      "polygraph lie detector test machine needle vintage",
-      "cinematic military pilot looking into camera serious"
-    ],
-    "topic": "The 1973 Coyne Helicopter UFO Encounter"
-  }
+  "pending_part_2": null
 }
