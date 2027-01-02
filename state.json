@@ -1,5 +1,5 @@
 {
-  "reel_count": 112,
+  "reel_count": 113,
   "promo_history": [
     {
       "angle_idx": 8,
@@ -107,20 +107,5 @@
     "The 1952 Washington D.C. UFO Flap",
     "The 1967 Forbech Magnetic Clock Anomaly"
   ],
-  "pending_part_2": {
-    "title": "PART 2: The Truth Behind The Freeze #shorts #mystery",
-    "description": "PART 2 (FINALE): Declassified military files reveal the horrifying truth behind the 1967 Forbech time freeze. #shorts #viral #mystery",
-    "voiceover_script": "In Part 1, we explored the terrifying night every clock in a Norwegian valley inexplicably shattered... but when military engineers excavated the anomaly site, the truth was far worse. Declassified documents from the Norwegian Defense Research Establishment confirm they unearthed a massive, perfectly spherical metallic artifact buried two hundred meters deep. The object was absorbing local kinetic energy and converting it into localized temporal displacement waves. Inside the perimeter, time had literally compressed, aging organic tissue by three years in mere seconds. Even more disturbing, the artifact wasn't man-made, and before scientists could safely power it down, it emitted one final, ear-splitting tone, and vanished entirely into the bedrock, leaving behind only melted stone and silence.",
-    "scene_keywords": [
-      "excavation site deep underground",
-      "mysterious metallic sphere artifact",
-      "glowing temporal energy waves",
-      "declassified military document stamps",
-      "aging effect visual representation",
-      "melted bedrock glowing hot stone",
-      "empty underground cavern silence",
-      "cinematic shocking conclusion shot"
-    ],
-    "topic": "The 1967 Forbech Magnetic Clock Anomaly"
-  }
+  "pending_part_2": null
 }
